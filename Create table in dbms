@@ -1,0 +1,5 @@
+Create table employee(
+employee_id INT,
+Time TIME,
+name varchar(15)
+);
